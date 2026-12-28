@@ -18,8 +18,13 @@ Support: tabulane.support@gmail.com
 | DriftGuard | Scan for leaked secrets and detect .env drift | [tabulane.driftguard](https://marketplace.visualstudio.com/items?itemName=tabulane.driftguard) | [Gumroad](https://tabulane.gumroad.com/l/driftguard-pro) |
 | ReleaseNote | Generate release notes from git history | [tabulane.releasenote](https://marketplace.visualstudio.com/items?itemName=tabulane.releasenote) | [Gumroad](https://tabulane.gumroad.com/l/releasenote-pro) |
 | AiCommitMate | Commit messages from your diff, template or BYOK AI | [tabulane.aicommitmate](https://marketplace.visualstudio.com/items?itemName=tabulane.aicommitmate) | [Gumroad](https://tabulane.gumroad.com/l/aicommitmate-pro) |
+| ApiDeck | Run .http requests and inspect API responses | [tabulane.apideck-runner](https://marketplace.visualstudio.com/items?itemName=tabulane.apideck-runner) | [Gumroad](https://tabulane.gumroad.com/l/apideck-pro) |
+| LogLens | Filter, summarize and export log files | [tabulane.loglens-plus](https://marketplace.visualstudio.com/items?itemName=tabulane.loglens-plus) | [Gumroad](https://tabulane.gumroad.com/l/loglens-pro) |
+| TeamConfigSync | Share and compare VS Code settings with your team | [tabulane.teamconfigsync](https://marketplace.visualstudio.com/items?itemName=tabulane.teamconfigsync) | [Gumroad](https://tabulane.gumroad.com/l/teamconfigsync-pro) |
+| UpdateRadar | Check npm dependencies against the registry | [tabulane.updateradar](https://marketplace.visualstudio.com/items?itemName=tabulane.updateradar) | [Gumroad](https://tabulane.gumroad.com/l/updateradar-pro) |
+| CsvCanvas (Obsidian) | Convert CSV files to Markdown tables inside Obsidian | [GitHub](https://github.com/tabulane/csvcanvas) | [Gumroad](https://tabulane.gumroad.com/l/csvcanvas-pro) |
 
-A bundle of all nine is available on Gumroad:
+A bundle of all fourteen is available on Gumroad:
 [Tabulane Dev Toolkit](https://tabulane.gumroad.com/l/dev-toolkit) — $79.
 
 ## Licensing
